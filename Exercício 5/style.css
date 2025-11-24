@@ -1,0 +1,73 @@
+body {
+    font-family: Arial, sans-serif;
+    background: #121212;
+    color: #f1f1f1;
+    padding: 20px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+h2 {
+    margin-bottom: 10px;
+    text-align: center;
+}
+
+/* Formulário */
+form {
+    background: #1e1e1e;
+    padding: 20px;
+    border-radius: 10px;
+    width: 300px;
+}
+
+input {
+    margin: 7px 0;
+    padding: 10px;
+    border: none;
+    border-radius: 6px;
+    background: #2c2c2c;
+    color: #fff;
+}
+
+button {
+    padding: 10px;
+    border: none;
+    border-radius: 6px;
+    background: #3a3a3a;
+    color: #fff;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+button:hover {
+    background: #505050;
+}
+
+/* Tabela */
+table {
+    margin-top: 25px;
+    border-collapse: collapse;
+    width: 600px;
+    background: #1e1e1e;
+    border-radius: 10px;
+    overflow: hidden;
+}
+
+th, td {
+    padding: 12px;
+    text-align: center;
+}
+
+tr:nth-child(even) {
+    background: #252525;
+}
+
+a {
+    color: #76a9ff;
+    text-decoration: none;
+}
+
+a:hover {
+    text-decoration: underline;
+}
